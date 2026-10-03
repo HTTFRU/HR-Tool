@@ -9,6 +9,9 @@ Hunt royale‼️‼️‼️
 *Update for new currency
 *Update for new item
 *Update new enchant type
+*Add new EASY MODE
+*Reworked menu hunter
+*Add perks 
 *
 
 [Version 0.0.3]
