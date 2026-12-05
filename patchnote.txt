@@ -1,4 +1,14 @@
-
+[Version 0.0.5]
+Hunt royale‼️‼️‼️
+*Reworked backup.
+*Added new methods save account.
+*displays everything ONLY in ENGLISH
+*Add fast button ban reason and remove cht_
+*Added 111 tombestones
+*Added custom avatar (38)
+*Add more 20 skins.
+*Add edit stats
+*Add edit relics.
 [Version 0.0.4]
 Serverside‼️‼️‼️
 *New modern redesigned Launcher interface beta test
@@ -12,7 +22,6 @@ Hunt royale‼️‼️‼️
 *Add new EASY MODE
 *Reworked menu hunter
 *Add perks 
-*
 
 [Version 0.0.3]
 *-fast easy mode for Color name
